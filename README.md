@@ -2,6 +2,8 @@
 
 A 64KB demoscene submission for the **API8 64K track**, written in C and GLSL.
 
+[![鏡花水月 (Flower in the mirror, moon in the water)](https://img.youtube.com/vi/A4uKAzl_gG0/0.jpg)](https://www.youtube.com/watch?v=A4uKAzl_gG0)
+
 ## Overview
 
 *鏡花水月* is a real-time raytraced demo. It features a custom N-body gravitational physics simulation that choreographs the motion of spheres across a serene moonlit lake surrounded by procedural Shan Shui style mountains, tumbling cherry blossoms, and glowing fireflies.
